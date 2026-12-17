@@ -1,11 +1,8 @@
 {
-  // To host a Mini App, uncomment and set "source" to its build output folder:
-  // "static": {
-  //   "source": "dist"
-  // },
   // Run a task (tgcloud/tasks/<name>.js) on a schedule: cron, 5 fields, UTC.
-  // "schedules": {
-  //   "daily-digest": { "task": "digest", "cron": "0 6 * * *" }
-  // },
+  "schedules": {
+    // Every minute: send any reminder that is due (tasks/tick.js).
+    "tick": { "task": "tick", "cron": "* * * * *" }
+  },
   "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json"
 }

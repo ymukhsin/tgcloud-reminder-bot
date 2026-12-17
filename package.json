@@ -1,10 +1,12 @@
 {
-  "name": "tgcloud-demo",
+  "name": "tgcloud-reminder-bot",
   "private": true,
+  "description": "Reminder bot for Telegram Serverless (tgcloud): /remind, /list, /cancel with KST times",
   "devDependencies": {
     "@tgcloud/cli": "^0.3.0"
   },
   "scripts": {
+    "test": "node --test test/",
     "deploy": "tgcloud push",
     "status": "tgcloud status",
     "run": "tgcloud run"
